@@ -1,0 +1,43 @@
+# Build outputs
+client/out/
+server/out/
+backtest/out/
+**/build/
+**/out/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# 真实配置（账号信息）—— 复制 config.example.ini 为 config.ini 并填写
+server/config/config.ini
+
+# 行情数据与运行时产物（按 README 用自己的数据源账号拉取）—— 仅根目录 data/
+/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Third-party libraries (fetch/build separately)
+backtest/third_party/
+
+# IDE
+.vscode/
+.idea/
+.qtcreator/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qt
+*.pro.user
+moc_*
+ui_*
+qrc_*
